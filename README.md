@@ -6,7 +6,7 @@ Finds signs of an attack in SSH and web server logs, and says what to do about e
 
 ## Try it
 
-Download the repository and open `index.html`. There is nothing to install. It starts with made-up sample logs; choose **Open log files** or drag files onto the page to use your own.
+**[Open the live demo](https://rabin90210.github.io/log-triage/)**, or download the repository and open `index.html`. There is nothing to install. It starts with made-up sample logs; choose **Open log files** or drag files onto the page to use your own.
 
 ## What it detects
 
