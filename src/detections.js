@@ -157,6 +157,28 @@
       return out;
     },
 
+    // root exists on every Linux server, so attackers always know the username.
+    function rootLogin(events) {
+      const root = events.filter((e) => e.source === 'ssh' && e.user === 'root');
+      return [...groupBy(root, (e) => e.ip)].map(([ip, list]) => {
+        const logins = list.filter((e) => e.kind === 'login_ok').length;
+        const failed = list.length - logins;
+        return {
+          rule: logins ? 'Direct root login' : 'Root login attempt',
+          severity: logins ? 'high' : 'low',
+          technique: logins ? ['T1078.003', 'Local Accounts'] : ['T1110', 'Brute Force'],
+          ip,
+          summary: logins
+            ? `${ip} logged in directly as root (${plural(logins, 'time')}, ${plural(failed, 'failed attempt')}).`
+            : `${ip} tried to log in as root ${plural(failed, 'time')} and failed.`,
+          advice: logins
+            ? 'Confirm who this was. Then set PermitRootLogin no in sshd_config and have staff use their own accounts with sudo, so actions can be traced to a person.'
+            : 'Check that PermitRootLogin is set to no in sshd_config, so guessing the root password cannot work.',
+          evidence: list,
+        };
+      });
+    },
+
     function nightLogin(events, cfg) {
       const night = events.filter((e) => e.kind === 'login_ok' && isNight(e.time, cfg.nightStart, cfg.nightEnd));
       return [...groupBy(night, (e) => JSON.stringify([e.user, e.ip])).values()].map((list) => ({

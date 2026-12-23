@@ -8,7 +8,7 @@ const { parseLog } = require('../src/parsers.js');
 
 const NOON = Date.UTC(2026, 0, 4, 12);
 const MIN = 60000;
-const ssh = (kind, minute, user = 'root', ip = '203.0.113.9') => ({ source: 'ssh', kind, time: NOON + minute * MIN, user, ip });
+const ssh = (kind, minute, user = 'alice', ip = '203.0.113.9') => ({ source: 'ssh', kind, time: NOON + minute * MIN, user, ip });
 const web = (urlPath, status, second = 0) => ({ source: 'web', kind: 'request', time: NOON + second * 1000, ip: '198.51.100.4', path: urlPath, status, agent: '' });
 const fails = (n, gap = 1) => Array.from({ length: n }, (_, i) => ssh('login_failed', i * gap));
 const rules = (events, cfg) => detect(events, cfg).map((a) => a.rule);
@@ -45,7 +45,7 @@ test('a single typo before a login is not an alert', () => {
 });
 
 test('a login from a different address is not blamed on the attacker', () => {
-  assert.deepEqual(rules([...fails(6), ssh('login_ok', 7, 'root', '10.0.0.5')]), ['SSH brute force']);
+  assert.deepEqual(rules([...fails(6), ssh('login_ok', 7, 'alice', '10.0.0.5')]), ['SSH brute force']);
 });
 
 test('many usernames from one address is spraying, not brute force', () => {
@@ -86,5 +86,23 @@ test('the sample logs trigger every rule', () => {
     assert.equal(r.skipped, 0);
     return r.events;
   });
-  assert.equal(new Set(rules(events)).size, 6);
+  assert.equal(new Set(rules(events)).size, 7);
+});
+
+test('root attempts are low, and a root login is high', () => {
+  const failed = detect([ssh('login_failed', 0, 'root')]);
+  assert.deepEqual(failed.map((a) => [a.rule, a.severity]), [['Root login attempt', 'low']]);
+  const worked = detect([ssh('login_failed', 0, 'root'), ssh('login_ok', 1, 'root')]);
+  assert.deepEqual(worked.map((a) => [a.rule, a.severity]), [['Direct root login', 'high']]);
+});
+
+test('names that only contain "root" are not root', () => {
+  assert.deepEqual(rules([ssh('login_failed', 0, 'groot'), ssh('login_ok', 1, 'rooter')]), []);
+});
+
+test('the test files give the alerts the README promises', () => {
+  const run = (f) => rules(parseLog(fs.readFileSync(path.join(__dirname, '../samples', f), 'utf8')).events).sort();
+  assert.deepEqual(run('test-quiet-day.log'), []);
+  assert.deepEqual(run('test-root-login.log'), ['Direct root login', 'Login succeeded after repeated failures', 'SSH brute force']);
+  assert.deepEqual(run('test-web-attack.log'), ['Web attack attempt', 'Web attack attempt']);
 });

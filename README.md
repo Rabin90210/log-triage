@@ -2,11 +2,23 @@
 
 Finds signs of an attack in SSH and web server logs, and says what to do about each one. It runs entirely in the browser, so the logs never leave your computer.
 
-![The dashboard showing eight alerts from the sample logs](docs/screenshot.png)
+![The dashboard showing nine alerts from the sample logs](docs/screenshot.png)
 
 ## Try it
 
 **[Open the live demo](https://rabin90210.github.io/log-triage/)**, or download the repository and open `index.html`. There is nothing to install. It starts with made-up sample logs; choose **Open log files** or drag files onto the page to use your own.
+
+### Test files
+
+The `samples` folder has small logs to try. All of them are made up.
+
+| File | What you should see |
+|---|---|
+| `test-quiet-day.log` | No alerts |
+| `test-root-login.log` | An attacker guesses the root password: three alerts |
+| `test-web-attack.log` | Two addresses attack a website: two alerts |
+
+You can also edit these files in a text editor and open them again to see how the alerts change.
 
 ## What it detects
 
@@ -17,6 +29,8 @@ Finds signs of an attack in SSH and web server logs, and says what to do about e
 | Password spraying | An address tries 5 different usernames in 10 minutes | High | T1110.003 |
 | Web attack attempt | A request contains SQL injection, path traversal, cross-site scripting, command injection or Log4Shell patterns | Medium, or high if the server answered with success | T1190 |
 | Web content scanning | An address asks for 15 different missing pages in 5 minutes | Medium | T1595.003 |
+| Direct root login | Someone logs in as `root` | High | T1078.003 |
+| Root login attempt | An address tries to log in as `root` and fails | Low | T1110 |
 | Login outside working hours | A successful login between 22:00 and 06:00 | Low | T1078 |
 
 The main thresholds can be changed under **Detection settings**. Alerts can be exported as CSV.
