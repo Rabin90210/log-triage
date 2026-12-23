@@ -1,0 +1,12 @@
+{
+  "name": "log-triage",
+  "version": "1.0.0",
+  "description": "Find attacks in SSH and web server logs, privately in your browser",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "samples": "node scripts/make-samples.js"
+  },
+  "engines": { "node": ">=20" }
+}

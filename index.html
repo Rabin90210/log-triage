@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- connect-src 'none': the browser itself blocks this page from sending logs anywhere -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Log Triage</title>
+  <meta name="description" content="Find attacks in SSH and web server logs, privately in your browser.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Log Triage</h1>
+      <p id="source" class="muted"></p>
+    </div>
+    <div class="actions">
+      <button id="sample" type="button">Use sample data</button>
+      <button id="export" type="button">Export alerts</button>
+      <label class="button primary" for="files">Open log files</label>
+      <input id="files" class="visually-hidden" type="file" multiple>
+    </div>
+  </header>
+
+  <main>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section id="headline" class="headline" aria-live="polite"></section>
+    <dl id="stats" class="stats"></dl>
+
+    <div class="charts">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Login attempts over time</h2>
+          <ul class="legend">
+            <li><span class="key failed"></span>Failed</li>
+            <li><span class="key ok"></span>Successful</li>
+          </ul>
+        </div>
+        <div id="timeline"></div>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><h2>Addresses behind the alerts</h2></div>
+        <div id="sources"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Alerts</h2>
+        <div class="filters">
+          <label>Severity
+            <select id="severity">
+              <option value="">All</option>
+              <option value="critical">Critical</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </label>
+          <label>Search <input id="search" type="search" placeholder="Address, user or rule"></label>
+        </div>
+      </div>
+      <div id="alerts"></div>
+    </section>
+
+    <details class="panel">
+      <summary>Detection settings</summary>
+      <form id="settings" class="settings">
+        <label>Failed logins that count as brute force <input name="bruteForceFailures" type="number" min="2" max="1000"></label>
+        <label>Time window in minutes <input name="bruteForceMinutes" type="number" min="1" max="1440"></label>
+        <label>Different usernames that count as spraying <input name="sprayUsers" type="number" min="2" max="1000"></label>
+        <label>Missing pages that count as a scan <input name="scanNotFound" type="number" min="2" max="1000"></label>
+        <label>Night starts at hour <input name="nightStart" type="number" min="0" max="23"></label>
+        <label>Night ends at hour <input name="nightEnd" type="number" min="0" max="23"></label>
+      </form>
+    </details>
+  </main>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="src/parsers.js"></script>
+  <script src="src/detections.js"></script>
+  <script src="src/sample-data.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

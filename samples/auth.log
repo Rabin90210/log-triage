@@ -1,0 +1,115 @@
+2026-12-22T02:11:03+11:00 web01 sshd[4947]: Failed password for deploy from 203.0.113.45 port 34666 ssh2
+2026-12-22T02:11:12+11:00 web01 sshd[4755]: Failed password for deploy from 203.0.113.45 port 46311 ssh2
+2026-12-22T02:11:25+11:00 web01 sshd[5566]: Failed password for deploy from 203.0.113.45 port 47486 ssh2
+2026-12-22T02:11:33+11:00 web01 sshd[5979]: Failed password for deploy from 203.0.113.45 port 49427 ssh2
+2026-12-22T02:11:44+11:00 web01 sshd[5643]: Failed password for deploy from 203.0.113.45 port 43919 ssh2
+2026-12-22T02:11:56+11:00 web01 sshd[6956]: Failed password for deploy from 203.0.113.45 port 36504 ssh2
+2026-12-22T02:12:08+11:00 web01 sshd[3635]: Failed password for deploy from 203.0.113.45 port 51643 ssh2
+2026-12-22T02:12:18+11:00 web01 sshd[7828]: Failed password for deploy from 203.0.113.45 port 48387 ssh2
+2026-12-22T02:12:32+11:00 web01 sshd[3940]: Failed password for deploy from 203.0.113.45 port 45349 ssh2
+2026-12-22T02:12:43+11:00 web01 sshd[6674]: Failed password for deploy from 203.0.113.45 port 50231 ssh2
+2026-12-22T02:12:54+11:00 web01 sshd[3291]: Failed password for deploy from 203.0.113.45 port 45494 ssh2
+2026-12-22T02:13:01+11:00 web01 sshd[5668]: Failed password for deploy from 203.0.113.45 port 59939 ssh2
+2026-12-22T02:13:13+11:00 web01 sshd[7895]: Failed password for deploy from 203.0.113.45 port 52823 ssh2
+2026-12-22T02:13:26+11:00 web01 sshd[2635]: Failed password for deploy from 203.0.113.45 port 51055 ssh2
+2026-12-22T02:13:35+11:00 web01 sshd[4434]: Failed password for deploy from 203.0.113.45 port 30873 ssh2
+2026-12-22T02:13:46+11:00 web01 sshd[7064]: Failed password for deploy from 203.0.113.45 port 32280 ssh2
+2026-12-22T02:13:59+11:00 web01 sshd[2389]: Failed password for deploy from 203.0.113.45 port 43116 ssh2
+2026-12-22T02:14:10+11:00 web01 sshd[4538]: Failed password for deploy from 203.0.113.45 port 52804 ssh2
+2026-12-22T02:14:19+11:00 web01 sshd[5253]: Failed password for deploy from 203.0.113.45 port 38405 ssh2
+2026-12-22T02:14:30+11:00 web01 sshd[3718]: Failed password for deploy from 203.0.113.45 port 33887 ssh2
+2026-12-22T02:14:43+11:00 web01 sshd[3113]: Failed password for deploy from 203.0.113.45 port 52382 ssh2
+2026-12-22T02:14:55+11:00 web01 sshd[8035]: Failed password for deploy from 203.0.113.45 port 44323 ssh2
+2026-12-22T02:15:03+11:00 web01 sshd[4153]: Failed password for deploy from 203.0.113.45 port 52782 ssh2
+2026-12-22T02:15:16+11:00 web01 sshd[5434]: Failed password for deploy from 203.0.113.45 port 57515 ssh2
+2026-12-22T02:15:27+11:00 web01 sshd[7842]: Failed password for deploy from 203.0.113.45 port 57615 ssh2
+2026-12-22T02:15:35+11:00 web01 sshd[8461]: Failed password for deploy from 203.0.113.45 port 52781 ssh2
+2026-12-22T02:15:49+11:00 web01 sshd[4376]: Failed password for deploy from 203.0.113.45 port 46231 ssh2
+2026-12-22T02:15:58+11:00 web01 sshd[8871]: Failed password for deploy from 203.0.113.45 port 30024 ssh2
+2026-12-22T02:16:10+11:00 web01 sshd[7227]: Failed password for deploy from 203.0.113.45 port 58887 ssh2
+2026-12-22T02:16:22+11:00 web01 sshd[8591]: Failed password for deploy from 203.0.113.45 port 46916 ssh2
+2026-12-22T02:16:32+11:00 web01 sshd[5887]: Failed password for deploy from 203.0.113.45 port 59713 ssh2
+2026-12-22T02:16:45+11:00 web01 sshd[4235]: Failed password for deploy from 203.0.113.45 port 48165 ssh2
+2026-12-22T02:16:55+11:00 web01 sshd[2044]: Failed password for deploy from 203.0.113.45 port 35633 ssh2
+2026-12-22T02:17:06+11:00 web01 sshd[5423]: Failed password for deploy from 203.0.113.45 port 49151 ssh2
+2026-12-22T02:17:14+11:00 web01 sshd[5844]: Failed password for deploy from 203.0.113.45 port 38866 ssh2
+2026-12-22T02:17:26+11:00 web01 sshd[5792]: Failed password for deploy from 203.0.113.45 port 57987 ssh2
+2026-12-22T02:17:39+11:00 web01 sshd[3603]: Failed password for deploy from 203.0.113.45 port 57775 ssh2
+2026-12-22T02:17:51+11:00 web01 sshd[5765]: Failed password for deploy from 203.0.113.45 port 52965 ssh2
+2026-12-22T02:18:02+11:00 web01 sshd[2751]: Failed password for deploy from 203.0.113.45 port 39251 ssh2
+2026-12-22T02:18:13+11:00 web01 sshd[2835]: Failed password for deploy from 203.0.113.45 port 33027 ssh2
+2026-12-22T02:18:24+11:00 web01 sshd[2778]: Failed password for deploy from 203.0.113.45 port 59953 ssh2
+2026-12-22T02:18:34+11:00 web01 sshd[3130]: Failed password for deploy from 203.0.113.45 port 39438 ssh2
+2026-12-22T02:18:44+11:00 web01 sshd[8104]: Failed password for deploy from 203.0.113.45 port 42902 ssh2
+2026-12-22T02:18:55+11:00 web01 sshd[2527]: Failed password for deploy from 203.0.113.45 port 33940 ssh2
+2026-12-22T02:19:04+11:00 web01 sshd[6853]: Failed password for deploy from 203.0.113.45 port 54662 ssh2
+2026-12-22T02:19:18+11:00 web01 sshd[4228]: Failed password for deploy from 203.0.113.45 port 34369 ssh2
+2026-12-22T02:20:12+11:00 web01 sshd[5671]: Accepted password for deploy from 203.0.113.45 port 55219 ssh2
+2026-12-22T05:40:00+11:00 web01 sshd[6511]: Failed password for invalid user admin from 198.51.100.77 port 56184 ssh2
+2026-12-22T05:40:04+11:00 web01 sshd[8716]: Failed password for invalid user admin from 198.51.100.77 port 49706 ssh2
+2026-12-22T05:40:21+11:00 web01 sshd[3765]: Failed password for invalid user test from 198.51.100.77 port 39683 ssh2
+2026-12-22T05:40:25+11:00 web01 sshd[7991]: Failed password for invalid user test from 198.51.100.77 port 52022 ssh2
+2026-12-22T05:40:42+11:00 web01 sshd[6036]: Failed password for invalid user oracle from 198.51.100.77 port 34880 ssh2
+2026-12-22T05:40:46+11:00 web01 sshd[2658]: Failed password for invalid user oracle from 198.51.100.77 port 51318 ssh2
+2026-12-22T05:41:03+11:00 web01 sshd[3615]: Failed password for invalid user ubuntu from 198.51.100.77 port 59228 ssh2
+2026-12-22T05:41:07+11:00 web01 sshd[6649]: Failed password for invalid user ubuntu from 198.51.100.77 port 38100 ssh2
+2026-12-22T05:41:24+11:00 web01 sshd[5676]: Failed password for invalid user git from 198.51.100.77 port 46101 ssh2
+2026-12-22T05:41:28+11:00 web01 sshd[6932]: Failed password for invalid user git from 198.51.100.77 port 56029 ssh2
+2026-12-22T05:41:45+11:00 web01 sshd[8243]: Failed password for invalid user postgres from 198.51.100.77 port 31906 ssh2
+2026-12-22T05:41:49+11:00 web01 sshd[3427]: Failed password for invalid user postgres from 198.51.100.77 port 51011 ssh2
+2026-12-22T05:42:06+11:00 web01 sshd[2262]: Failed password for invalid user jenkins from 198.51.100.77 port 46028 ssh2
+2026-12-22T05:42:10+11:00 web01 sshd[4212]: Failed password for invalid user jenkins from 198.51.100.77 port 50564 ssh2
+2026-12-22T05:42:27+11:00 web01 sshd[8365]: Failed password for invalid user backup from 198.51.100.77 port 45338 ssh2
+2026-12-22T05:42:31+11:00 web01 sshd[5446]: Failed password for invalid user backup from 198.51.100.77 port 43895 ssh2
+2026-12-22T05:42:48+11:00 web01 sshd[7567]: Failed password for invalid user ftp from 198.51.100.77 port 32479 ssh2
+2026-12-22T05:42:52+11:00 web01 sshd[8199]: Failed password for invalid user ftp from 198.51.100.77 port 50702 ssh2
+2026-12-22T05:43:09+11:00 web01 sshd[3001]: Failed password for invalid user nagios from 198.51.100.77 port 54661 ssh2
+2026-12-22T05:43:13+11:00 web01 sshd[7081]: Failed password for invalid user nagios from 198.51.100.77 port 34127 ssh2
+2026-12-22T08:01:32+11:00 web01 sshd[6767]: Accepted publickey for marcus from 10.0.4.35 port 55360 ssh2
+2026-12-22T08:08:57+11:00 web01 sshd[5854]: Accepted publickey for marcus from 10.0.4.35 port 56684 ssh2
+2026-12-22T08:24:26+11:00 web01 sshd[2755]: Failed password for marcus from 10.0.4.35 port 34215 ssh2
+2026-12-22T08:24:35+11:00 web01 sshd[3977]: Accepted publickey for marcus from 10.0.4.35 port 37692 ssh2
+2026-12-22T08:34:13+11:00 web01 sshd[5131]: Accepted publickey for priya from 10.0.4.21 port 30769 ssh2
+2026-12-22T08:34:18+11:00 web01 sshd[5274]: Accepted publickey for deploy from 10.0.4.10 port 50039 ssh2
+2026-12-22T09:07:32+11:00 web01 sshd[4982]: Accepted publickey for marcus from 10.0.4.35 port 59635 ssh2
+2026-12-22T09:14:06+11:00 web01 sshd[7449]: Accepted publickey for priya from 10.0.4.21 port 43240 ssh2
+2026-12-22T09:26:07+11:00 web01 sshd[7633]: Accepted publickey for priya from 10.0.4.21 port 47812 ssh2
+2026-12-22T09:35:30+11:00 web01 sshd[5062]: Accepted publickey for deploy from 10.0.4.10 port 30254 ssh2
+2026-12-22T09:52:34+11:00 web01 sshd[2905]: Accepted publickey for deploy from 10.0.4.10 port 39430 ssh2
+2026-12-22T09:55:48+11:00 web01 sshd[4146]: Accepted publickey for deploy from 10.0.4.10 port 51302 ssh2
+2026-12-22T10:16:01+11:00 web01 sshd[8180]: Accepted publickey for marcus from 10.0.4.35 port 40019 ssh2
+2026-12-22T10:41:52+11:00 web01 sshd[7877]: Accepted publickey for priya from 10.0.4.21 port 50915 ssh2
+2026-12-22T10:47:52+11:00 web01 sshd[2639]: Accepted publickey for priya from 10.0.4.21 port 55725 ssh2
+2026-12-22T10:55:56+11:00 web01 sshd[2177]: Accepted publickey for deploy from 10.0.4.10 port 57746 ssh2
+2026-12-22T11:16:29+11:00 web01 sshd[3383]: Accepted publickey for priya from 10.0.4.21 port 57413 ssh2
+2026-12-22T12:02:04+11:00 web01 sshd[7598]: Accepted publickey for deploy from 10.0.4.10 port 59362 ssh2
+2026-12-22T12:34:46+11:00 web01 sshd[7715]: Failed password for priya from 10.0.4.21 port 34605 ssh2
+2026-12-22T12:34:55+11:00 web01 sshd[7370]: Accepted publickey for priya from 10.0.4.21 port 59032 ssh2
+2026-12-22T12:58:40+11:00 web01 sshd[6903]: Accepted publickey for marcus from 10.0.4.35 port 40841 ssh2
+2026-12-22T13:07:14+11:00 web01 sshd[5435]: Accepted publickey for priya from 10.0.4.21 port 50935 ssh2
+2026-12-22T13:15:15+11:00 web01 sshd[4567]: Failed password for priya from 10.0.4.21 port 49440 ssh2
+2026-12-22T13:15:24+11:00 web01 sshd[3784]: Accepted publickey for priya from 10.0.4.21 port 44232 ssh2
+2026-12-22T13:15:56+11:00 web01 sshd[7806]: Accepted publickey for priya from 10.0.4.21 port 34658 ssh2
+2026-12-22T13:22:00+11:00 web01 sshd[8450]: Failed password for root from 198.51.100.12 port 57151 ssh2
+2026-12-22T13:22:24+11:00 web01 sshd[6373]: Failed password for root from 198.51.100.12 port 40861 ssh2
+2026-12-22T13:22:48+11:00 web01 sshd[6220]: Failed password for root from 198.51.100.12 port 53220 ssh2
+2026-12-22T13:23:12+11:00 web01 sshd[2057]: Failed password for root from 198.51.100.12 port 58846 ssh2
+2026-12-22T13:23:36+11:00 web01 sshd[2694]: Failed password for root from 198.51.100.12 port 59736 ssh2
+2026-12-22T13:24:00+11:00 web01 sshd[2935]: Failed password for root from 198.51.100.12 port 50562 ssh2
+2026-12-22T13:24:24+11:00 web01 sshd[3557]: Failed password for root from 198.51.100.12 port 35123 ssh2
+2026-12-22T13:24:48+11:00 web01 sshd[4743]: Failed password for root from 198.51.100.12 port 57354 ssh2
+2026-12-22T13:25:12+11:00 web01 sshd[5529]: Failed password for root from 198.51.100.12 port 33926 ssh2
+2026-12-22T13:30:57+11:00 web01 sshd[7713]: Accepted publickey for priya from 10.0.4.21 port 51229 ssh2
+2026-12-22T13:41:02+11:00 web01 sshd[7365]: Accepted publickey for priya from 10.0.4.21 port 43785 ssh2
+2026-12-22T13:41:42+11:00 web01 sshd[5148]: Accepted publickey for marcus from 10.0.4.35 port 59709 ssh2
+2026-12-22T13:59:58+11:00 web01 sshd[2382]: Accepted publickey for deploy from 10.0.4.10 port 53546 ssh2
+2026-12-22T14:14:35+11:00 web01 sshd[5136]: Failed password for marcus from 10.0.4.35 port 58215 ssh2
+2026-12-22T14:14:44+11:00 web01 sshd[6027]: Accepted publickey for marcus from 10.0.4.35 port 40579 ssh2
+2026-12-22T15:30:02+11:00 web01 sshd[8329]: Accepted publickey for priya from 10.0.4.21 port 51943 ssh2
+2026-12-22T15:33:36+11:00 web01 sshd[4928]: Accepted publickey for marcus from 10.0.4.35 port 41395 ssh2
+2026-12-22T15:41:16+11:00 web01 sshd[7568]: Accepted publickey for marcus from 10.0.4.35 port 58817 ssh2
+2026-12-22T16:13:23+11:00 web01 sshd[6236]: Accepted publickey for priya from 10.0.4.21 port 50119 ssh2
+2026-12-22T16:17:41+11:00 web01 sshd[7114]: Accepted publickey for marcus from 10.0.4.35 port 40626 ssh2
+2026-12-22T16:59:51+11:00 web01 sshd[8031]: Accepted publickey for priya from 10.0.4.21 port 49260 ssh2
+2026-12-22T17:52:33+11:00 web01 sshd[6127]: Accepted publickey for priya from 10.0.4.21 port 52455 ssh2
+2026-12-22T23:14:40+11:00 web01 sshd[7944]: Accepted publickey for marcus from 10.0.4.35 port 37771 ssh2
