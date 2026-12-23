@@ -1,0 +1,5 @@
+2026-12-21T09:02:11+11:00 web01 sshd[3100]: Accepted publickey for priya from 10.0.4.21 port 51022 ssh2
+2026-12-21T10:15:40+11:00 web01 sshd[3100]: Failed password for marcus from 10.0.4.35 port 51300 ssh2
+2026-12-21T10:15:52+11:00 web01 sshd[3100]: Accepted password for marcus from 10.0.4.35 port 51300 ssh2
+2026-12-21T14:30:05+11:00 web01 sshd[3100]: Accepted publickey for deploy from 10.0.4.10 port 52001 ssh2
+2026-12-21T16:48:19+11:00 web01 sshd[3100]: Accepted publickey for priya from 10.0.4.21 port 52410 ssh2
